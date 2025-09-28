@@ -1,0 +1,10 @@
+.user-card {
+    background-color: #e6f7ff;
+    padding: 1rem;
+    margin: 1rem auto;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  }
+  
